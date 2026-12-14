@@ -338,14 +338,14 @@ A snapshot is `{"format": "pi"|"opencode"|"openai", "session": "<exact-id>",
 ## Tests
 
 ```sh
-python3 -m unittest discover -s tests -v      # 107 tests (27 of them jev-bus contract)
-node --test tests/native.test.mjs             # 15 tests, drives the real worker
+python3 -m unittest discover -s tests -v      # 94 tests (25 of them jev-bus contract)
+node --test tests/native.test.mjs             # 13 tests, drives the real worker
 python3 examples/gate_demo.py --choice prune  # offline host-contract demo
 ```
 
 Set `PYTHON_BINARY` if `python3` is not the interpreter the Node suite should
 spawn. Raw logs from the reference run are in `tests-python.log` and
-`tests-node.log`. **122 passing local tests are not 122 live harness or model
+`tests-node.log`. **107 passing local tests are not 107 live harness or model
 tests** — evaluator responses are deterministic fixtures, not measured accuracy
 or savings. [VALIDATION.md](docs/VALIDATION.md) lists exactly what was and was
 not exercised.
@@ -360,8 +360,8 @@ not exercised.
 | `jev_prune/gate.py` | Host decision-state contract: Prune, Compact, Pause |
 | `jev_prune/installer.py` | Root detection, plans, backups, ownership, doctor, removal |
 | `jev_prune/fsutil.py` | Symlink refusal, atomic writes, locks, receipt store |
-| `adapters/` | `pi.mjs`, `opencode.mjs`, `hermes.py` and the shared `bridge.mjs` |
-| `docs/` | [Compatibility](docs/COMPATIBILITY.md) · [Security](docs/SECURITY.md) · [Validation](docs/VALIDATION.md) · [Native contract](docs/NATIVE_CONTRACT.md) |
+| `adapters/` | `pi.mjs`, `opencode.mjs`, `hermes.py`, plus the shared `bridge.mjs` and `bus.mjs` |
+| `docs/` | [Compatibility](docs/COMPATIBILITY.md) · [Security](docs/SECURITY.md) · [Validation](docs/VALIDATION.md) · [Native contract](docs/NATIVE_CONTRACT.md) · [Bus](docs/BUS.md) |
 | `build_release.py` | Reproducible self-contained installer and source ZIP |
 
 There is no MCP server in this kit. An MCP assessment tool alone would not grant
