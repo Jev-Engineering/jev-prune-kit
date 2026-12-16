@@ -351,8 +351,8 @@ python3 examples/gate_demo.py --choice prune  # offline host-contract demo
 ```
 
 Set `PYTHON_BINARY` if `python3` is not the interpreter the Node suite should
-spawn. Raw logs from the reference run are in `tests-python.log` and
-`tests-node.log`. **107 passing local tests are not 107 live harness or model
+spawn. Raw logs from the 0.1.0 reference run (73 Python and 15 Node tests) are in
+`tests-python.log` and `tests-node.log`. **107 passing local tests are not 107 live harness or model
 tests** — evaluator responses are deterministic fixtures, not measured accuracy
 or savings. [VALIDATION.md](docs/VALIDATION.md) lists exactly what was and was
 not exercised.
