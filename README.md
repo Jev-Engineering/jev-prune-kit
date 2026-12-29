@@ -1,3 +1,13 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jev-prune-kit by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Docs](docs/) · [Contributing](https://github.com/Jev-Engineering/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Jev-Engineering/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
 <p align="center"><img src="assets/banner.jpg" alt="A stream of document cards passes through a telescope lens filter; duplicates fade while one retained amber card stays bright." width="100%"></p>
 
 <div align="center">
@@ -221,7 +231,7 @@ threshold is a semantic safety guarantee.
 
 ## Coexisting with `jev-context-fabric`
 
-[`jev-context-fabric`](https://github.com/CompleteTech-LLC-AI-Research/jev-context-fabric)
+[`jev-context-fabric`](https://github.com/Jev-Engineering/jev-context-fabric)
 prunes the *other half* of a transcript: it removes **old assistant prose** and injects
 retrieved evidence, where this kit substitutes **duplicate read result bodies**. Disjoint work,
 and genuinely complementary — but both wanted OpenCode's
@@ -370,3 +380,21 @@ context-editing authority.
 ## License
 
 Code and documentation are released under the [MIT License](LICENSE).
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
