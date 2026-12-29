@@ -1,0 +1,5 @@
+for: Jev-Engineering/jev-prune-kit
+subtitle: Drop repeated file reads, keep the evidence
+chips:
+  key:
+  - Zero dependencies
