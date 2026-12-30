@@ -33,4 +33,4 @@ inks, without a tile or glow. Do not render the repository name in the image.
 
 ## `docs/images/banner.png`
 
-GitHub Showcase 1.0.0 composed the banner from the icon and typeset text. SHA-256 `29c7b9ab5bd86a06e3b05e93e43eb02525d4a837037be9cbebbc1a2f725b3fb0`.
+GitHub Showcase 1.0.0 composed the banner from the icon and typeset text. SHA-256 `5949bc68b9158b6788a7d27ed12828112f5d0c526f147501ba17e935bce7889e`.
