@@ -3,3 +3,7 @@ subtitle: Drop repeated file reads, keep the evidence
 chips:
   key:
   - Zero dependencies
+  attrs:
+  - Python 3.10+
+  - Offline
+  - CLI

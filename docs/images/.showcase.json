@@ -40,13 +40,13 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "f6adfcedea4c6492900235946031072b1b6b6ea3fbd10ddec87a7fcb054adc6b",
+ "fingerprint": "7a77bc5cab8b645bd7b6829fc89658a535567fd39c40ddfec1b60d2246fe6835",
  "inputs": {
   "description": "Scan coding-agent requests for repeated file reads and leave out the extra copies while keeping the evidence.",
   "icon_sha256": "4d14ecec50f2cf897ae633f9420551793b16a5323ee5a13d0dc5c7f37316b1e9",
   "language": "Python",
   "license": "MIT",
-  "override_sha256": "917a74148e24513c259b7d6c071d9dac3bc5ef7e0d7fa63d0fa270ff445e34d9",
+  "override_sha256": "490eea43ea9374c5f8787ff0c29c2492a3d2e268dc8279e10e922bf08e0c1af2",
   "owner": "Jev-Engineering",
   "repo": "jev-prune-kit",
   "topics": [
@@ -62,7 +62,7 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 122692,
+   "bytes": 120677,
    "chips": [
     {
      "box": [
@@ -83,33 +83,33 @@
       38
      ],
      "kind": "attr",
-     "source": "manifest",
+     "source": "override",
      "text": "Python 3.10+"
     },
     {
      "box": [
       897.1,
       243.0,
-      191.5,
-      38
-     ],
-     "kind": "attr",
-     "source": "manifest",
-     "text": "No dependencies"
-    },
-    {
-     "box": [
-      1100.6,
-      243.0,
       91.6,
       38
      ],
      "kind": "attr",
-     "source": "readme",
+     "source": "override",
      "text": "Offline"
+    },
+    {
+     "box": [
+      1000.7,
+      243.0,
+      59.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "CLI"
     }
    ],
-   "fingerprint": "f6adfcedea4c6492900235946031072b1b6b6ea3fbd10ddec87a7fcb054adc6b",
+   "fingerprint": "7a77bc5cab8b645bd7b6829fc89658a535567fd39c40ddfec1b60d2246fe6835",
    "icon_source": "repo",
    "px": [
     2560,
@@ -117,7 +117,7 @@
    ],
    "repository_id": 1377762833,
    "scale": 2,
-   "sha256": "29c7b9ab5bd86a06e3b05e93e43eb02525d4a837037be9cbebbc1a2f725b3fb0"
+   "sha256": "5949bc68b9158b6788a7d27ed12828112f5d0c526f147501ba17e935bce7889e"
   },
   "card.svg": {
    "bytes": 27879,
